@@ -1,0 +1,6 @@
+2026-02-27 18:42:01 | GET | /api/users | 200 | 123ms
+BAD LINE THAT SHOULD BE SKIPPED
+2026-02-27 18:42:03 | POST | /login | 401 | 89ms
+2026-02-27 18:42:05 | GET | dashboard | 500 | 301ms
+2026-02-27 18:42:07 | GET | /api/users | 200 | -2ms
+2026-02-27 18:42:09|GET|/api/items|200|10ms

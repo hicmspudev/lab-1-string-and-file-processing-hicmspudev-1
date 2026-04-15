@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/Users/ivancabrera/Development/lab-1-string-and-file-processing-hicmspudev-1/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/log_analyzer_solution.dir/main.cpp.o -c /Users/ivancabrera/Development/lab-1-string-and-file-processing-hicmspudev-1/main.cpp",
+  "file": "/Users/ivancabrera/Development/lab-1-string-and-file-processing-hicmspudev-1/main.cpp",
+  "output": "/Users/ivancabrera/Development/lab-1-string-and-file-processing-hicmspudev-1/cmake-build-debug/CMakeFiles/log_analyzer_solution.dir/main.cpp.o"
+},
+{
+  "directory": "/Users/ivancabrera/Development/lab-1-string-and-file-processing-hicmspudev-1/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/log_analyzer_solution.dir/Formatting.cpp.o -c /Users/ivancabrera/Development/lab-1-string-and-file-processing-hicmspudev-1/Formatting.cpp",
+  "file": "/Users/ivancabrera/Development/lab-1-string-and-file-processing-hicmspudev-1/Formatting.cpp",
+  "output": "/Users/ivancabrera/Development/lab-1-string-and-file-processing-hicmspudev-1/cmake-build-debug/CMakeFiles/log_analyzer_solution.dir/Formatting.cpp.o"
+},
+{
+  "directory": "/Users/ivancabrera/Development/lab-1-string-and-file-processing-hicmspudev-1/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/log_analyzer_solution.dir/LogProcessing.cpp.o -c /Users/ivancabrera/Development/lab-1-string-and-file-processing-hicmspudev-1/LogProcessing.cpp",
+  "file": "/Users/ivancabrera/Development/lab-1-string-and-file-processing-hicmspudev-1/LogProcessing.cpp",
+  "output": "/Users/ivancabrera/Development/lab-1-string-and-file-processing-hicmspudev-1/cmake-build-debug/CMakeFiles/log_analyzer_solution.dir/LogProcessing.cpp.o"
+}
+]
